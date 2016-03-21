@@ -8,24 +8,24 @@ Foreign key to the builtin User model | The file name  | Customized file type in
 
 ### Task
 
-author: Foreign key to the builtin User model
+**author**: Foreign key to the builtin User model
  
-name: The file name
+**name**: The file name
 
-train_in: The FileBase instance for input training data
+**train_in**: The FileBase instance for input training data
 
-train_out: The FileBase instance for output training data
+**train_out**: The FileBase instance for output training data
  
-test_in: The FileBase instance for input test data
+**test_in**: The FileBase instance for input test data
  
-test_out: The FileBase instance for output test data
+**test_out**: The FileBase instance for output test data
 
-model: The FileBase instance for generated model
+**model**: The FileBase instance for generated model
 
-parameter: The FileBase instance for input parameter
+**parameter**: The FileBase instance for input parameter
 
-create_time: The create time
+**create_time**: The create time
 
-finish_time: The finish time, also the elapsed time.
+**finish_time**: The finish time, also the elapsed time.
 
-completed_status: Indicate the task status
+**completed_status**: Indicate the task status
