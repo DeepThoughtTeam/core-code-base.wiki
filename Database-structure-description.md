@@ -28,4 +28,4 @@ create_time: The create time
 
 finish_time: The finish time, also the elapsed time.
 
-completed_status 
+completed_status: Indicate the task status
